@@ -25,7 +25,7 @@
 
 ### ✂️ Zodex Cut (Video Editor)
 - **Full Video Editor:** A complete video editor built right into Zodex with no limits, made to be powerful but easy to use.
-- **Timeline & Tools:** Multiple video and audio tracks, a live preview, Premiere-style tools and keyboard shortcuts, and panels you can rearrange however you like.
+- **Timeline & Tools:** Multiple video and audio tracks, a live preview, professional editing tools and keyboard shortcuts, and panels you can rearrange however you like.
 - **Effects & Transitions:** 30+ effects including a green screen key, 60+ transitions, keyframes, text, and shapes.
 - **Export Anywhere:** Export to MP4, MOV, WebM, GIF, or audio only, up to 4K, ready for YouTube, Shorts, and TikTok.
 - **Never Lose Your Work:** Projects autosave and can be recovered if Zodex closes unexpectedly.
