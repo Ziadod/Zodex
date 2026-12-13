@@ -21,11 +21,17 @@
 - **Record & Replay:** Record your keyboard and mouse and replay them accurately, in any game or app.
 - **Hotkeys:** Start and stop recording or playback with your own hotkeys.
 - **Speed & Loops:** Replay at different speeds, once, a set number of times, or on repeat.
+- **Save & Load:** Save your recordings as files and load them back whenever you want.
+
+### ✂️ Zodex Cut (Video Editor)
+- **Full Video Editor:** A complete video editor built right into Zodex with no limits, made to be powerful but easy to use.
+- **Timeline & Tools:** Multiple video and audio tracks, a live preview, Premiere-style tools and keyboard shortcuts, and panels you can rearrange however you like.
+- **Effects & Transitions:** 30+ effects including a green screen key, 60+ transitions, keyframes, text, and shapes.
+- **Export Anywhere:** Export to MP4, MOV, WebM, GIF, or audio only, up to 4K, ready for YouTube, Shorts, and TikTok.
+- **Never Lose Your Work:** Projects autosave and can be recovered if Zodex closes unexpectedly.
 
 ### 🧩 Addons
-Install extra tools with one click from inside Zodex:
-- **Zodex MC:** Minecraft with our mods, ready to play.
-- **Zodex Sentinel:** AFK automation for Tower Defense Simulator.
+More tools made by Zodex that you can install with one click from inside the app. Whenever a new tool comes out, you'll find it there, so all Zodex tools are in one place.
 
 ## ⚡ Why Zodex
 - **Fast & Lightweight:** A tiny download that opens quickly and uses little memory.
@@ -37,7 +43,7 @@ Install extra tools with one click from inside Zodex:
 
 ## 📥 How to Install
 1. Go to the **[Releases](../../releases)** page.
-2. Download the latest `Zodex-Setup-x.x.x.exe` (for example `Zodex-Setup-2.0.0.exe`).
+2. Download the latest `Zodex-Setup-x.x.x.exe` (for example `Zodex-Setup-2.1.0.exe`).
 3. Run the installer and you're good to go!
 4. Get your license key from the **[Official Website](https://zodex.best)**.
 
