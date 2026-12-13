@@ -36,7 +36,7 @@ More tools made by Zodex that you can install with one click from inside the app
 ## ⚡ Why Zodex
 - **Fast & Lightweight:** A tiny download that opens quickly and uses little memory.
 - **Beautiful UI:** A fancy, highly polished, and beautiful user interface.
-- **Secure:** Your data stays local. Zodex encrypts your sessions on your PC, and only installs updates signed by us.
+- **Secure:** Your data stays local. Zodex encrypts your sessions on your PC, and only installs updates signed by me.
 
 ## 💻 Requirements
 - Windows 10 or Windows 11 (64-bit).
@@ -53,4 +53,6 @@ Zodex comes with a built-in auto-updater. Whenever a new version is released her
 ---
 <div align="center">
   <i>Created by Ziadod</i>
+  <br />
+  <sub>Zodex is an independent project and isn't affiliated with, endorsed by, or sponsored by Roblox Corporation or any other company mentioned here. All product names and trademarks belong to their owners.</sub>
 </div>
